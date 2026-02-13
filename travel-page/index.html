@@ -3,91 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel Web App Landing Page</title>
+    <title>GeoVoyager</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <header>
-        <nav>
-            <div class="logo">GeoVoyager Travel</div>
-            
-            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-            <label for="menu-toggle" class="hamburger">&#9776;</label>
-            
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#destinations">Destinations</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<header>
+    <nav>
+        <div class="logo">Geo<span>Voyager</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn-red">Sign Up</button>
+    </nav>
+</header>
 
-    <main>
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <h1>Explore the World With Us</h1>
-                <p>Your ultimate journey begins here. Discover breathtaking destinations.</p>
-                <a href="#destinations" class="cta-button">Start Exploring</a>
+<main>
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Get started your exciting <span>journey</span> with us.</h1>
+            <p>Discover beautiful places and create unforgettable memories with our exclusive travel packages.</p>
+            <button class="btn-outline">Discover Now</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://media.istockphoto.com/id/537460686/photo/young-african-guy-on-vacation.jpg?s=612x612&w=0&k=20&c=T6z_nO5_TifsR3KJlbvQLuiLfOfCu4Kw01bwjeLND4Y=" alt="Traveler">
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Things you need <span>to do</span></h2>
+        <div class="flex-container">
+            <div class="box">
+                <div class="icon">📅</div>
+                <h3>Sign Up</h3>
+                <p>Register to start planning your perfect itinerary.</p>
             </div>
-        </section>
-
-        <section id="features" class="features">
-            <h2>Why Choose Us?</h2>
-            <p>Our mission is to make exploring the world accessible and unforgettable.</p>
-            <div class="feature-grid">
-                <div class="feature-card">
-                    <h3>Curated Trips</h3>
-                    <p>Handpicked destinations just for you.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>24/7 Support</h3>
-                    <p>We are always here to help you on your journey.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Best Value</h3>
-                    <p>Unbeatable prices for premium experiences.</p>
-                </div>
+            <div class="box">
+                <div class="icon">💰</div>
+                <h3>Worth of Money</h3>
+                <p>Get the best deals for your budget.</p>
             </div>
-        </section>
+            <div class="box">
+                <div class="icon">🗺️</div>
+                <h3>Exciting Travel</h3>
+                <p>Explore wide ranges of exciting experiences.</p>
+            </div>
+        </div>
+    </section>
 
-        <section id="destinations" class="destinations">
-            <h2>Popular Destinations</h2>
-            <div class="destination-container">
-                <div class="destination-card">
-                    <img src="images/destination1.jpg" alt="Beach" width="100%">
-                    <h3>Tropical Paradise</h3>
-                    <p>Relax on the calm and white sand beaches.</p>
-                </div>
-                <div class="destination-card">
-                    <img src="images/destination2.jpg" alt="Mountain View" width="100%" height="100%">
-                    <h3>Mountain Retreat</h3>
-                    <p>Experience the thrill of high-altitude adventures.</p>
-                </div>
-                <div class="destination-card">
-                    <img src="images/destination3.jpg" alt="City" width="100%">
-                    <h3>Urban Exploration</h3>
-                    <p>Discover the vibrant culture of world-class cities.</p>
+    <section id="destinations" class="destinations">
+        <h2>Exclusive <span>deals & discounts</span></h2>
+        <div class="grid-container">
+            <div class="card">
+                <img src="images/destination1.jpg" alt="Madrid">
+                <div class="card-info">
+                    <h3>Leicester Island(4.8/5)</h3>
+                    <p>Spain - Rs 56,000/-</p>
+                    <button class="btn-small">Book</button>
                 </div>
             </div>
-        </section>
+            <div class="card">
+                <img src="images/destination2.jpg" alt="Firenze">
+                <div class="card-info">
+                    <h3>Stanley Bunglaow(4.5/5)</h3>
+                    <p>Italy - Rs 47,000/-</p>
+                    <button class="btn-small">Book</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/destination3.jpg" alt="Paris">
+                <div class="card-info">
+                    <h3>Freetown (4.9/5)</h3>
+                    <p>France -Rs 49,000/-</p>
+                    <button class="btn-small">Book</button>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <section id="contact" class="contact">
-            <h2>Get In Touch</h2>
-            <p>Sign up for updates or ask us a question.</p>
-            <form action="#" method="POST" class="contact-form">
-                <input type="text" name="name" placeholder="Your Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-                <button type="submit" class="cta-button">Send Message</button>
-            </form>
-        </section>
-    </main>
+    <section id="contact" class="contact">
+    <div class="contact-container">
+        <h2>Get In <span>Touch</span></h2>
+        <p>Fill out the form below to plan your next journey.</p>
+        
+        <form action="#" method="POST" class="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="3">
+            </div>
 
-    <footer>
-        <p>&copy; 2026 GeoVoyager Travel. All rights reserved.</p>
-    </footer>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="email@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about your travel plans..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-red">Send Message</button>
+        </form>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 GeoVoyager. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
